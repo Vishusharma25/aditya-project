@@ -1,0 +1,9 @@
+Place the MySQL Connector/J JAR file in this directory.
+
+Download from: https://dev.mysql.com/downloads/connector/j/
+
+File needed: mysql-connector-j-8.x.xx.jar
+
+After placing the JAR here, you can compile using:
+  ant compile
+  ant run
